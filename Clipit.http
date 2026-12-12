@@ -1,0 +1,6 @@
+@Clipit_HostAddress = http://localhost:5040
+
+GET {{Clipit_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
